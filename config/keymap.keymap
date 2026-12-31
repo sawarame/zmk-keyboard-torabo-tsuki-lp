@@ -148,7 +148,7 @@
         zenhan_mac: zenhan_mac {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LC(SPACE))>;
+            bindings = <&kp LC(SPACE)>;
             label = "ZENHAN_MAC";
         };
 
